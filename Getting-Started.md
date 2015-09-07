@@ -75,4 +75,4 @@ $ rundock ssh -g /path/to/your-dir/hostgroup.yml -c 'your-gread-command' -d /pat
 $ rundock do /path/to/your-dir/scenario.yml -d /path/to/your-dir/default_ssh_options.yml
 ```
 
-For more detail. You can see from `rundock -h` command.
+For more detail. You can see from `rundock -h` command or [Wiki pages](https://github.com/hiracy/rundock/wiki).
