@@ -45,4 +45,5 @@ You can be omitted sections below the Node Information.
 # Hostgroup YAML Structure
 
 Hostgroup file is an alias of configuration up to the node information section.
+
 It's used to complement the rundock-ssh.
