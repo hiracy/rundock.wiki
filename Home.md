@@ -4,7 +4,7 @@ Welcome to the rundock wiki!
 - How to write scenarios
   - [Overview](https://github.com/hiracy/rundock/wiki/Scenario-Overview)
   - [Scenario Section](https://github.com/hiracy/rundock/wiki/Scenario-Scenario)
-  - [Node Information Section](https://github.com/hiracy/rundock/wiki/Scenario-Nodeinfo)
+  - [Target Information Section](https://github.com/hiracy/rundock/wiki/Scenario-TargetInfo)
   - [Task Section](https://github.com/hiracy/rundock/wiki/Scenario-Task)
   - [Hook Section](https://github.com/hiracy/rundock/wiki/Scenario-Hook)
 - How to create plugins
