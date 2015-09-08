@@ -10,9 +10,9 @@ $ gem install rundock
 Edit your hostgroup to "hostgroup.yml" like this sample.
 
 ```
-# node section
-- node: 192.168.1.11
-- node: host-alias-01
+# target section
+- target: 192.168.1.11
+- target: host-alias-01
 ---
 # host information section
 host-alias-01:
@@ -33,11 +33,11 @@ Edit your operation scenario to "[scenario.yml](https://github.com/hiracy/rundoc
 
 ```
 # scenario section
-- node: 192.168.1.11
+- target: 192.168.1.11
   command:
     - "sudo hostname new-host-01"
     - "sudo sed -i -e 's/HOSTNAME=old-host-01/HOSTNAME=new-host-01/g' /etc/sysconfig/network"
-- node: host-alias-01
+- target: host-alias-01
   command:
     - "sudo yum -y install ruby"
   task:
