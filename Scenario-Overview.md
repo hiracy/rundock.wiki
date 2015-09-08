@@ -9,11 +9,11 @@ That has the following sections.
 3. [Task Section](https://github.com/hiracy/rundock/wiki/Scenario-Task)
 4. [Hook Section](https://github.com/hiracy/rundock/wiki/Scenario-Hook)
 
-#### Omit Section
+## Omit Sections
 
 You can be omitted sections below the Node Information.
 
- - full sections
+### full sections
 
 ```
 :
@@ -34,7 +34,57 @@ You can be omitted sections below the Node Information.
 ---
 ```
 
- - minimam sections
+- sample
+
+```
+- node: anyhost-01
+  task:
+    - anytask
+  hook:
+    - mail_to_anyuser
+---
+anyhost-01:
+  host: 192.168.1.11
+  ssh_opts:
+    port: 22
+    user: anyuser
+---
+anytask:
+  command:
+    - "cp /tmp/aaa /var/tmp/aaa"
+---
+mail_to_anyuser:
+  hook_type: mail
+  smtp_server: mail.rundock.org
+```
+
+### hook and task sections omitted
+
+```
+:
+[scenario section with real hostname]
+:
+---
+:
+[node infomation section]
+:
+```
+
+- sample
+
+```
+- node: anyhost-01
+  command:
+    - "cp /tmp/aaa /var/tmp/aaa"
+---
+anyhost-01:
+  host: 192.168.1.11
+  ssh_opts:
+    port: 22
+    user: anyuser
+```
+
+### minimam sections
 
 ```
 :
@@ -42,8 +92,37 @@ You can be omitted sections below the Node Information.
 :
 ```
 
+- sample
+
+```
+# use defautl ssh configuration(https://github.com/hiracy/rundock/blob/master/default_ssh.yml)
+- node: 192.168.1.11
+  command:
+    - "cp /tmp/aaa /var/tmp/aaa"
+```
+
 # Hostgroup YAML Structure
 
 Hostgroup file is an alias of configuration up to the node information section.
 
 It's used to complement the rundock-ssh.
+
+- sample
+
+```
+# node section
+- node: 192.168.1.11 # use default ssh
+- node: host-alias-01
+---
+# host information section
+host-alias-01:
+  host: 192.168.1.12
+  ssh_opts:
+    port: 2222
+    user: anyuser
+    keys: ["~/.ssh/id_rsa_anyuser"]
+```
+
+```
+rundock ssh -g /path/to/your-dir/hostgroup.yml -c 'your-gread-command'
+```
