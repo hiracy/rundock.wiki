@@ -5,13 +5,13 @@ Rundock uses [Structured](http://www.yaml.org/spec/1.2/spec.html#id2760395) YAML
 That has the following sections.
 
 1. [Scenario Section](https://github.com/hiracy/rundock/wiki/Scenario-Scenario)
-2. [Node Information Section](https://github.com/hiracy/rundock/wiki/Scenario-Nodeinfo)
+2. [Target Information Section](https://github.com/hiracy/rundock/wiki/Scenario-TargetInfo)
 3. [Task Section](https://github.com/hiracy/rundock/wiki/Scenario-Task)
 4. [Hook Section](https://github.com/hiracy/rundock/wiki/Scenario-Hook)
 
 ## Omit Sections
 
-You can be omitted sections below the Node Information.
+You can be omitted sections below the Target Information.
 
 ### full sections
 
@@ -21,7 +21,7 @@ You can be omitted sections below the Node Information.
 :
 ---
 :
-[node infomation section]
+[target information section]
 :
 ---
 :
@@ -37,7 +37,7 @@ You can be omitted sections below the Node Information.
 - sample
 
 ```
-- node: anyhost-01
+- target: anyhost-01
   task:
     - anytask
   hook:
@@ -66,14 +66,14 @@ mail_to_anyuser:
 :
 ---
 :
-[node infomation section]
+[target information section]
 :
 ```
 
 - sample
 
 ```
-- node: anyhost-01
+- target: anyhost-01
   command:
     - "cp /tmp/aaa /var/tmp/aaa"
 ---
@@ -96,23 +96,23 @@ anyhost-01:
 
 ```
 # use defautl ssh configuration(https://github.com/hiracy/rundock/blob/master/default_ssh.yml)
-- node: 192.168.1.11
+- target: 192.168.1.11
   command:
     - "cp /tmp/aaa /var/tmp/aaa"
 ```
 
 # Hostgroup YAML Structure
 
-Hostgroup file is an alias of configuration up to the node information section.
+Hostgroup file is an alias of configuration up to the target information sections.
 
 It's used to complement the rundock-ssh.
 
 - sample
 
 ```
-# node section
-- node: 192.168.1.11 # use default ssh
-- node: host-alias-01
+# target information section
+- target: 192.168.1.11 # use default ssh
+- target: host-alias-01
 ---
 # host information section
 host-alias-01:
