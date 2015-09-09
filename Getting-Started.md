@@ -14,7 +14,7 @@ Edit your hostgroup to "hostgroup.yml" like this sample.
 - target: 192.168.1.11
 - target: host-alias-01
 ---
-# host information section
+# target information section
 host-alias-01:
   host: 192.168.1.12
   ssh_opts:
