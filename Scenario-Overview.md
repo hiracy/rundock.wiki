@@ -110,11 +110,11 @@ It's used to complement the rundock-ssh.
 - sample
 
 ```
-# target information section
+# target section
 - target: 192.168.1.11 # use default ssh
 - target: host-alias-01
 ---
-# host information section
+# target information section
 host-alias-01:
   host: 192.168.1.12
   ssh_opts:
