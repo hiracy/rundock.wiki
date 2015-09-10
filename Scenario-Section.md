@@ -1,21 +1,28 @@
 
 # Scenario Section
 
-The scenario section, you can write the flow of the target and its processing.
+The scenario section, you can write the flow of the target array and its processing.
 
 # structure
 
+[scheme(Kwalify)]
+
 ```
-- target: <target_name>
-  <operation_name>:
-    <operation_content>
-  <operation_name>:
-    :
-  hook:
-    - <hook_name>
-      :
-- target: <target_name>
-  :
+type: seq
+sequence:
+  - type: map
+    mapping:
+    'target':
+      type:     str
+      required: true
+    <operation_name>:
+      type:     map
+      required: false
+    'hook':
+      type:
+        - str
+        - seq
+      required: false
 ```
 
 [sample]
@@ -34,42 +41,31 @@ The scenario section, you can write the flow of the target and its processing.
 
 ## target
 
-- Type:  Array&#x3008;Hash&#x3009;
-- Requied: true
-
 Specify in order from the top of the unit of processing.
 
-### &#x3008;target_name&#x3009;
+- Requied true
 
-- Type:  String
-- Requied: true
-
-Specify [target](https://github.com/hiracy/rundock/wiki/Scenario-TargetInfo) or **resolvable hostname or real ip address**.
+|Value    |Content|
+|:--------|:------|
+|String   |Specify [target](https://github.com/hiracy/rundock/wiki/Scenario-TargetInfo) or **resolvable hostname or real ip address**|
 
 ## &#x3008;operation_name&#x3009;
 
-- Type:  Array&#x3008;Hash&#x3009;
-- Requied: false
+Specify [built-in operations](https://github.com/hiracy/rundock/wiki/Build-in-Operations) or [plugin operations](https://github.com/hiracy/rundock/wiki/Plugin-Operation).
 
-Specify [built-in operations](https://github.com/hiracy/rundock/wiki/Build-in-Operations) or [plugin operations](https://github.com/hiracy/rundock/wiki/Plugin-Operation.)
+- Requied false
 
-## &#x3008;operation_content&#x3009;
-
-- Type:  Any
-- Requied: false
-
-Specify operation contents.(If you make plugin, its depend on implementation)
+|Value    |Content|
+|:--------|:------|
+|String   |Specify operation contents.(If you make plugin, its depend on implementation)|
 
 ## hook
 
-- Type:  Hash
-- Requied: false
-
 Specify the hooks to be executed after the operations.
 
-## &#x3008;hook_name&#x3009;
+- Requied false
 
-- Type:  String or Array&#x3008;String&#x3009;
-- Requied: true
-
-Specify [hook aliases](https://github.com/hiracy/rundock/wiki/Hook-Section).
+|Value    |Content|
+|:--------|:------|
+|String   |Specify individual [hook aliase](https://github.com/hiracy/rundock/wiki/Hook-Section) or 'all'|
+|Array    |Specify individual [hook aliases](https://github.com/hiracy/rundock/wiki/Hook-Section)        |
