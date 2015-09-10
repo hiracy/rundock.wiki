@@ -2,7 +2,7 @@
 
 Rundock operations basically consists of a plug-in module.
 
-However, the following you will use by default.
+However, the following you can use by default.
 
 ## command
 
