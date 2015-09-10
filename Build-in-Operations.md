@@ -1,0 +1,53 @@
+# Build in Operations
+
+Rundock operations basically consists of a plug-in module.
+However, the following you will use by default.
+
+## command
+
+Execute commands.
+
+[scheme(Kwalify)]
+
+```
+type: seq
+sequence:
+  - type: str
+```
+
+[sample]
+
+```
+- target: 192.168.10.11
+  command:
+    - hostname
+    - cp /tmp/aaa /var/tmp/aaa
+- target: anyhost-01
+  command:
+    - sed -i -e "s/abc/def/g" /var/tmp/aaa
+```
+
+## task
+
+Execute Tasks in accordance with [Task Informations](https://github.com/hiracy/rundock/wiki/Task-Section).
+
+[scheme(Kwalify)]
+
+```
+type: seq
+sequence:
+  - type: str
+```
+
+[sample]
+
+```
+- target: 192.168.10.11
+  task:
+    - any_task
+---
+---
+any_task:
+  command:
+    - sed -i -e "s/abc/def/g" /var/tmp/aaa
+```
