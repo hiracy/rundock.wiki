@@ -34,7 +34,7 @@ You can be omitted sections below the Target Information.
 ---
 ```
 
-- sample
+### [sample]
 
 ```
 - target: anyhost-01
@@ -70,7 +70,7 @@ mail_to_anyuser:
 :
 ```
 
-- sample
+### [sample]
 
 ```
 - target: anyhost-01
@@ -92,7 +92,7 @@ anyhost-01:
 :
 ```
 
-- sample
+### [sample]
 
 ```
 # use defautl ssh configuration(https://github.com/hiracy/rundock/blob/master/default_ssh.yml)
@@ -107,7 +107,7 @@ Hostgroup file is an alias of configuration up to the target information section
 
 It's used to complement the rundock-ssh.
 
-- sample
+### [sample]
 
 ```
 # target section
