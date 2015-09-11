@@ -57,7 +57,7 @@ Specify [built-in operations](https://github.com/hiracy/rundock/wiki/Build-in-Op
 
 |Value    |Content|
 |:--------|:------|
-|String   |Specify operation contents.(If you make plugin, its depend on implementation)|
+|Any      |Specify operation contents.(If you make plugin, its depend on implementation)|
 
 ## hook
 
