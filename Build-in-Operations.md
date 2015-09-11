@@ -52,3 +52,36 @@ any_task:
   command:
     - sed -i -e "s/abc/def/g" /var/tmp/aaa
 ```
+
+## deploy
+
+Copy local file or directories to remote nodes.
+
+[scheme(Kwalify)]
+
+```
+type: seq
+sequence:
+  - type: map
+    mapping:
+      'src':
+        type: str
+      'dst':
+        type: str
+```
+
+[sample]
+
+```
+- target: 192.168.10.11
+  deploy:
+    - src: /var/rundock/srcfiles/srcfile
+      dst: /etc/rundock/dst.conf
+    - src: /var/rundock/srcdirs/srcdir
+      dst: /etc/rundock/dst
+---
+---
+any_task:
+  command:
+    - sed -i -e "s/abc/def/g" /var/tmp/aaa
+```
