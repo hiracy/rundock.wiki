@@ -64,7 +64,9 @@ Specify the detail attributes of target.
 
 ## &#x3008;target_depend_attributes&#x3009;
 
-Specify the target depends attributes.you can use this for [your plugins](https://github.com/hiracy/rundock/wiki/Plugin-Operation).
+Specify the target depends attributes.
+
+You can use this for [your plugins](https://github.com/hiracy/rundock/wiki/Plugin-Operation).
 
 - Requied false
 
