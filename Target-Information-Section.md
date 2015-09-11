@@ -1,0 +1,73 @@
+
+# Target Information Section
+
+The Target Information section, you can write entity of the target specified in the scenario section.
+
+# structure
+
+### [scheme(Kwalify)]
+
+```
+type: map
+mapping:
+  - type: map
+    mapping:
+    <target_name>:  map
+      mapping:
+        "host":
+          type:  str
+          required: false
+        "ssh_opts":
+          type:  map
+          required: false
+        <target_depend_attributes>:
+          type: any
+          required: false
+```
+
+### [sample]
+
+```
+- target: anyhost-01
+  command:
+    - sed -i -e "s/abc/def/g" /var/tmp/aaa
+---
+anyohost-01
+  host: 192.168.1.11
+  ssh_opts:
+    port: 22
+    user: anyuser
+  machine_type: ec2
+```
+
+# detail
+
+## host
+
+Specify the ssh accessible hostname or IP address.
+
+- Requied true
+
+|Value    |Content|
+|:--------|:------|
+|String   |ssh accessible hostname or IP address|
+
+## ssh_opts
+
+Specify the detail attributes of target.
+
+- Requied false
+
+|Value    |Content|
+|:--------|:------|
+|Hash     |Specify the [Net::SSH::Config](http://net-ssh.github.io/ssh/v2/api/classes/Net/SSH/Config.html)|
+
+## &#x3008;target_depend_attributes&#x3009;
+
+Specify the target depends attributes.you can use this for [your plugins](https://github.com/hiracy/rundock/wiki/Plugin-Operation).
+
+- Requied false
+
+|Value    |Content|
+|:--------|:------|
+|Any     |Specify the host depends contents|
