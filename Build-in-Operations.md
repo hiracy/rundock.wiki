@@ -79,9 +79,4 @@ sequence:
       dst: /etc/rundock/dst.conf
     - src: /var/rundock/srcdirs/srcdir
       dst: /etc/rundock/dst
----
----
-any_task:
-  command:
-    - sed -i -e "s/abc/def/g" /var/tmp/aaa
 ```
