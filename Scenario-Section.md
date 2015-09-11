@@ -5,7 +5,7 @@ The scenario section, you can write the flow of the target array and its process
 
 # structure
 
-[scheme(Kwalify)]
+### [scheme(Kwalify)]
 
 ```
 type: seq
@@ -25,7 +25,7 @@ sequence:
       required: false
 ```
 
-[sample]
+### [sample]
 
 ```
 - target: 192.168.10.11
