@@ -8,9 +8,9 @@ However, the following you can use by default.
 
 Execute commands.
 
-If 'errexit: <true or false>' specified. switch the interruption when the execution error has occured.
+If 'errexit: &#x3008;true or false&#x3009;' specified. switch the interruption when the execution error has occured.
 
-[scheme(Kwalify)]
+### [scheme(Kwalify)]
 
 ```
 type: seq
@@ -23,7 +23,7 @@ sequence:
     required: false
 ```
 
-[sample]
+### [sample]
 
 ```
 - target: 192.168.10.11
@@ -42,7 +42,7 @@ sequence:
 
 Execute Tasks in accordance with [Task Informations](https://github.com/hiracy/rundock/wiki/Task-Section).
 
-[scheme(Kwalify)]
+### [scheme(Kwalify)]
 
 ```
 type: seq
@@ -50,7 +50,7 @@ sequence:
   - type: str
 ```
 
-[sample]
+### [sample]
 
 ```
 - target: 192.168.10.11
@@ -67,7 +67,7 @@ any_task:
 
 Copy local file or directories to remote nodes.
 
-[scheme(Kwalify)]
+### [scheme(Kwalify)]
 
 ```
 type: seq
@@ -80,7 +80,7 @@ sequence:
         type: str
 ```
 
-[sample]
+### [sample]
 
 ```
 - target: 192.168.10.11
