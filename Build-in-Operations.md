@@ -8,12 +8,19 @@ However, the following you can use by default.
 
 Execute commands.
 
+If 'errexit: <true or false>' specified. switch the interruption when the execution error has occured.
+
 [scheme(Kwalify)]
 
 ```
 type: seq
 sequence:
   - type: str
+  - type: map
+  mapping:
+  'errexit':
+    type:     bool
+    required: false
 ```
 
 [sample]
@@ -22,7 +29,10 @@ sequence:
 - target: 192.168.10.11
   command:
     - hostname
-    - cp /tmp/aaa /var/tmp/aaa
+    - errexit: true
+    - rm -fr /path/to/riskydir
+    - errexit: false
+    - rm -f /path/to/safetyfile
 - target: anyhost-01
   command:
     - sed -i -e "s/abc/def/g" /var/tmp/aaa
