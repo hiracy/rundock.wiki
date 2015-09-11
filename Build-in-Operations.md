@@ -74,6 +74,17 @@ sequence:
 
 ```
 - target: 192.168.10.11
+    task:
+      - deploy_task
+- target: 192.168.10.12
+    task:
+      - deploy_task
+- target: 192.168.10.13
+    task:
+      - deploy_task
+---
+---
+deploy_task:
   deploy:
     - src: /var/rundock/srcfiles/srcfile
       dst: /etc/rundock/dst.conf
