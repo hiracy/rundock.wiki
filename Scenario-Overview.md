@@ -5,7 +5,7 @@ Rundock uses [Structured](http://www.yaml.org/spec/1.2/spec.html#id2760395) YAML
 That has the following sections.
 
 1. [Scenario Section](https://github.com/hiracy/rundock/wiki/Scenario-Section)
-2. [Target Information Section](https://github.com/hiracy/rundock/wiki/TargetInfo-Section)
+2. [Target Information Section](https://github.com/hiracy/rundock/wiki/Target-Information-Section)
 3. [Task Section](https://github.com/hiracy/rundock/wiki/Task-Section)
 4. [Hook Section](https://github.com/hiracy/rundock/wiki/Hook-Section)
 
