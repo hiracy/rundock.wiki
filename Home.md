@@ -5,7 +5,7 @@ Welcome to the rundock wiki!
   - [Overview](https://github.com/hiracy/rundock/wiki/Scenario-Overview)
   - [Scenario Section](https://github.com/hiracy/rundock/wiki/Scenario-Section)
     - [Build-in Operations](https://github.com/hiracy/rundock/wiki/Build-in-Operations)
-  - [Target Information Section](https://github.com/hiracy/rundock/wiki/Target-Info-Section)
+  - [Target Information Section](https://github.com/hiracy/rundock/wiki/Target-Information-Section)
   - [Task Section](https://github.com/hiracy/rundock/wiki/Task-Section)
   - [Hook Section](https://github.com/hiracy/rundock/wiki/Hook-Section)
 - How to create plugins
