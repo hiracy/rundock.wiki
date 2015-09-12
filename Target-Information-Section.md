@@ -35,7 +35,7 @@ mapping:
   command:
     - sed -i -e "s/abc/def/g" /var/tmp/aaa
 ---
-anyohost-01
+anyohost-01:
   host: 192.168.1.11
   ssh_opts:
     port: 22
