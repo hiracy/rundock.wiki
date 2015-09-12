@@ -83,16 +83,22 @@ sequence:
 ### [sample]
 
 ```
-- target: 192.168.10.11
-    task:
-      - deploy_task
-- target: 192.168.10.12
-    task:
-      - deploy_task
-- target: 192.168.10.13
+- target_group: deploy_to_servers
     task:
       - deploy_task
 ---
+deploy_to_servers:
+  target_type: group
+  targets:
+    - anyhost-01
+    - anyhost-02
+    - anyhost-03
+anyhost-01:
+  host: 192.168.10.1
+anyhost-02:
+  host: 192.168.10.2
+anyhost-03:
+  host: 192.168.10.3
 ---
 deploy_task:
   deploy:
