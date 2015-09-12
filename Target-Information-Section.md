@@ -14,6 +14,9 @@ mapping:
     mapping:
     <target_name>:  map
       mapping:
+        "target_type":
+          type: str
+          required: false
         "host":
           type:  str
           required: false
@@ -41,6 +44,17 @@ anyohost-01
 ```
 
 # detail
+
+## target_type
+
+Specify the target type of target.
+
+- Requied false
+- Default 'host'
+
+|Value    |Content|
+|:--------|:------|
+|String   |host: target is host|
 
 ## host
 
