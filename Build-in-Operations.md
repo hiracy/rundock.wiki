@@ -135,3 +135,45 @@ deploy_task:
           type: command
           value: 'uname -r'
 ```
+
+### detail
+
+#### src
+
+- Requied true
+
+|Value    |Content|
+|:--------|:------|
+|String   |Specify local file or erb template file or directory|
+
+#### dst
+
+- Requied true
+
+|Value    |Content|
+|:--------|:------|
+|String   |Specify remote destination path|
+
+### binding
+
+- Requied false
+
+|Value  |Content|
+|:------|:------|
+|Hash   |Specify mapping for the template conversion|
+
+### &#x3008;bind_name&#x3009;
+
+- Requied false
+
+|Value  |Content|
+|:------|:------|
+|Hash   |Specify variable for mapping|
+
+#### type
+
+- Requied true
+
+|Value  |Content|
+|:------|:------|
+|String |- command: variable is command result|
