@@ -94,6 +94,8 @@ Specify the detail attributes of target.
 
 Specify the target depends attributes.
 
+If you specified target_group, you must specify member targets in target section.
+
 You can use this for [your plugins](https://github.com/hiracy/rundock/wiki/Plugin-Operation).
 
 - Requied false
