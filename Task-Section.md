@@ -10,9 +10,13 @@ Task Information section, you can write entity of the task operations specified 
 ```
 type: map
 mapping:
-  <operation_name>:
+  <task_name>:
     type:     map
     required: false
+    mapping:
+      <operation_name>:
+      type:     any
+      required: false
 ```
 
 ### [sample]
@@ -34,6 +38,16 @@ write_echo:
 ```
 
 ### detail
+
+#### &#x3008;task_name&#x3009;
+
+Specify the task entity of scenario section.
+
+- Requied false
+
+|Value  |Content|
+|:------|:------|
+|Any    |task entity|
 
 #### &#x3008;operation_name&#x3009;
 
