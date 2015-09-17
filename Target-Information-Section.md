@@ -68,8 +68,7 @@ Specify the target type of target.
 
 |Value    |Content|
 |:--------|:------|
-|String   |host: target is host<br>
-           group: target is group   |
+|String   |host: target is host<br>group: target is group   |
 
 ## host
 
