@@ -41,7 +41,7 @@ write_echo:
 
 #### &#x3008;task_name&#x3009;
 
-Specify the task entity of scenario section.
+Specify the task entity of [scenario section](https://github.com/hiracy/rundock/wiki/Scenario-Section#operation_name).
 
 - Requied false
 
