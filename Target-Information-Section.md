@@ -59,6 +59,16 @@ anyohost-02:
 
 # detail
 
+#### &#x3008;target_name&#x3009;
+
+Specify the target entity of [scenario section](https://github.com/hiracy/rundock/wiki/Scenario-Section#operation_name).
+
+- Requied false
+
+|Value  |Content|
+|:------|:------|
+|Any    |target entity|
+
 ## &#x3008;target_type&#x3009;
 
 Specify the target entity of scenario section or target_group.
