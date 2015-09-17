@@ -168,7 +168,7 @@ deploy_task:
 
 |Value  |Content|
 |:------|:------|
-|Hash   |Specify variable for mapping|
+|Hash   |Specify mapping for conversion|
 
 #### type
 
@@ -176,5 +176,13 @@ deploy_task:
 
 |Value  |Content|
 |:------|:------|
-|String |command: variable is command result
-         aaaaaa |
+|String |command: variable is command result|
+
+
+#### value
+
+- Requied true
+
+|Value  |Content|
+|:------|:------|
+|Hash   |Specify variable for mapping|
