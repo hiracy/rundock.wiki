@@ -65,7 +65,7 @@ any_task:
 
 ## deploy
 
-Copy local file or directories to remote nodes.
+Deploy local file or directories to remote nodes.
 
 ### [scheme(Kwalify)]
 
@@ -76,8 +76,26 @@ sequence:
     mapping:
       'src':
         type: str
+        required: true
       'dst':
         type: str
+        required: true
+      'erb':
+        type: bool
+        required: false
+      'binding':
+        type: map
+        mapping:
+          "<bind_name>":
+            type:  map
+            required: false
+            mapping:
+              "type":
+                type:  str
+                required: false
+              "value":
+                type: str
+                required: true
 ```
 
 ### [sample]
@@ -106,4 +124,14 @@ deploy_task:
       dst: /etc/rundock/dst.conf
     - src: /var/rundock/srcdirs/srcdir
       dst: /etc/rundock/dst
+    - src: /var/rundock/srcfiles/src.erb
+      dst: /etc/rundock/dst.compiled
+      erb: true
+      binding:
+        hostname:
+          type: command
+          value: 'hostname'
+        linux_ver:
+          type: command
+          value: 'uname -r'
 ```
