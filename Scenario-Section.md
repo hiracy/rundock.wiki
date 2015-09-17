@@ -1,7 +1,7 @@
 
 # Scenario Section
 
-The scenario section, you can write the flow of the target array and its processing.
+Scenario section, you can write the flow of the target array and its processing.
 
 # structure
 
