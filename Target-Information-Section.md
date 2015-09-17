@@ -59,6 +59,16 @@ anyohost-02:
 
 # detail
 
+## &#x3008;target_type&#x3009;
+
+Specify the target entity of scenario section or target_group.
+
+- Requied false
+
+|Value  |Content|
+|:------|:------|
+|Any    |target entity|
+
 ## target_type
 
 Specify the target type of target.
