@@ -51,4 +51,4 @@ Specify the task entity of scenario section.
 
 #### &#x3008;operation_name&#x3009;
 
-This content is same as (scenario section)[https://github.com/hiracy/rundock/wiki/Scenario-Section#operation_name].
+This content is same as [scenario section](https://github.com/hiracy/rundock/wiki/Scenario-Section#operation_name).
