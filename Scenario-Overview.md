@@ -1,7 +1,7 @@
 
 # Scenario YAML Structure
 
-Rundock uses [Structured](http://www.yaml.org/spec/1.2/spec.html#id2760395) YAML File.
+Rundock uses [Structured YAML](http://www.yaml.org/spec/1.2/spec.html#id2760395) File.
 That has the following sections.
 
 1. [Scenario Section](https://github.com/hiracy/rundock/wiki/Scenario-Section)
