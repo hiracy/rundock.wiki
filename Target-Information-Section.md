@@ -34,12 +34,26 @@ mapping:
 - target: anyhost-01
   command:
     - sed -i -e "s/abc/def/g" /var/tmp/aaa
+- target_group: anyhostgroup
+  command:
+    - sed -i -e "s/abc/def/g" /var/tmp/aaa
 ---
+anyhostgroup:
+  target_type: group
+  targets:
+    - anyhost-01
+    - anyhost-02
 anyohost-01:
   host: 192.168.1.11
   ssh_opts:
     port: 22
     user: anyuser
+  machine_type: ec2
+anyohost-02:
+  host: 192.168.1.12
+  ssh_opts:
+    port: 2222
+    user: anotheruser
   machine_type: ec2
 ```
 
@@ -54,7 +68,8 @@ Specify the target type of target.
 
 |Value    |Content|
 |:--------|:------|
-|String   |host: target is host|
+|String   |host: target is host<br>
+           group: target is group   |
 
 ## host
 
