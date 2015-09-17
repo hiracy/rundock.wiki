@@ -59,13 +59,23 @@ anyhost-01:
 
 ## target
 
-Specify in order from the top of the unit of processing.
+Specify the target in order from the top of the unit of processing.
 
-- Requied true
+- Requied false
 
 |Value    |Content|
 |:--------|:------|
-|String   |Specify [target](https://github.com/hiracy/rundock/wiki/Scenario-TargetInfo) or **resolvable hostname or real ip address**|
+|String   |Specify [target](https://github.com/hiracy/rundock/wiki/Target-Information-Section) or **resolvable hostname or real ip address**|
+
+## target_group
+
+Specify the targets that defined target information section in order from the top of the unit of processing.
+
+- Requied false
+
+|Value    |Content|
+|:--------|:------|
+|String   |Specify [target group](https://github.com/hiracy/rundock/wiki/Target-Information-Section)|
 
 ## &#x3008;operation_name&#x3009;
 
