@@ -1,7 +1,7 @@
 
 # Target Information Section
 
-The Target Information section, you can write entity of the target specified in the scenario section.
+Target Information section, you can write entity of the target specified in the scenario section.
 
 # structure
 
