@@ -176,5 +176,5 @@ deploy_task:
 
 |Value  |Content|
 |:------|:------|
-|String |command: variable is command result|
-|       |        |
+|String |command: variable is command result
+         aaaaaa |
