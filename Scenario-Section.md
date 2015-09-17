@@ -14,7 +14,10 @@ sequence:
     mapping:
     'target':
       type:     str
-      required: true
+      required: false
+    'target_group':
+      type:     str
+      required: false
     <operation_name>:
       type:     map
       required: false
@@ -32,9 +35,24 @@ sequence:
   command:
     - hostname
     - cp /tmp/aaa /var/tmp/aaa
-- target: anyhost-01
+- target_group: anyhostgroup
   command:
     - sed -i -e "s/abc/def/g" /var/tmp/aaa
+---
+anyhostgroup:
+  target_type: group
+  targets:
+    - anyhost-01
+    - anyhost-02
+anyhost-01:
+  target_type: host
+  host: 192.168.10.11
+anyhost-01:
+  target_type: host
+  host: 192.168.10.11
+  ssh_opts:
+    port: 2222
+    user: anyuser
 ```
 
 # detail
