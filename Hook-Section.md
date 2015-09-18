@@ -1,7 +1,7 @@
 
 # Hook Section
 
-Hook section, you can write entity of hook specified in scenario section.
+Hook section, you can write entity of hooks specified in scenario section.
 
 Hook action is fired after execution of each targets.
 
