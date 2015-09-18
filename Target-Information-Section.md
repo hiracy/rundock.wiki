@@ -1,7 +1,7 @@
 
 # Target Information Section
 
-Target Information section, you can write entity of the target specified in the scenario section.
+Target Information section, you can write entity of target specified in scenario section.
 
 # structure
 
@@ -61,7 +61,7 @@ anyohost-02:
 
 #### &#x3008;target_name&#x3009;
 
-Specify the target entity of [scenario section](https://github.com/hiracy/rundock/wiki/Scenario-Section#operation_name).
+Specify target entity of [scenario section](https://github.com/hiracy/rundock/wiki/Scenario-Section#operation_name).
 
 - Requied false
 
@@ -71,7 +71,7 @@ Specify the target entity of [scenario section](https://github.com/hiracy/rundoc
 
 ## &#x3008;target_type&#x3009;
 
-Specify the target entity of scenario section or target_group.
+Specify target entity of scenario section or target_group.
 
 - Requied false
 
@@ -81,7 +81,7 @@ Specify the target entity of scenario section or target_group.
 
 ## target_type
 
-Specify the target type of target.
+Specify target type of target.
 
 - Requied false
 - Default 'host'
@@ -92,7 +92,7 @@ Specify the target type of target.
 
 ## host
 
-Specify the ssh accessible hostname or IP address.
+Specify ssh accessible hostname or IP address.
 
 - Requied true
 
@@ -102,17 +102,17 @@ Specify the ssh accessible hostname or IP address.
 
 ## ssh_opts
 
-Specify the detail attributes of target.
+Specify detail attributes of target.
 
 - Requied false
 
 |Value    |Content|
 |:--------|:------|
-|Hash     |Specify the [Net::SSH::Config](http://net-ssh.github.io/ssh/v2/api/classes/Net/SSH/Config.html)|
+|Hash     |Specify [Net::SSH::Config](http://net-ssh.github.io/ssh/v2/api/classes/Net/SSH/Config.html)|
 
 ## &#x3008;target_depend_attributes&#x3009;
 
-Specify the target depends attributes.
+Specify target depends attributes.
 
 If you specified target_group, you must specify member targets in target section.
 
@@ -122,4 +122,4 @@ You can use this for [your plugins](https://github.com/hiracy/rundock/wiki/Plugi
 
 |Value    |Content|
 |:--------|:------|
-|Any     |Specify the host depends contents|
+|Any     |Specify host depends contents|
