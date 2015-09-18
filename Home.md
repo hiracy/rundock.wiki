@@ -1,4 +1,4 @@
-Welcome to the rundock wiki!
+Welcome to rundock wiki!
 
 - [Getting Started](https://github.com/hiracy/rundock/wiki/Getting-Started)
 - How to write scenarios
