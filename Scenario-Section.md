@@ -1,7 +1,7 @@
 
 # Scenario Section
 
-Scenario section, you can write the flow of the target array and its processing.
+Scenario section, you can write flow of target array and its processing.
 
 # structure
 
@@ -59,7 +59,7 @@ anyhost-01:
 
 ## target
 
-Specify the target in order from the top of the unit of processing.
+Specify target in order from top of unit of processing.
 
 - Requied false
 
@@ -69,7 +69,7 @@ Specify the target in order from the top of the unit of processing.
 
 ## target_group
 
-Specify the targets that defined target information section in order from the top of the unit of processing.
+Specify targets that defined target information section in order from top of unit of processing.
 
 - Requied false
 
@@ -89,7 +89,7 @@ Specify [built-in operations](https://github.com/hiracy/rundock/wiki/Build-in-Op
 
 ## hook
 
-Specify the hooks to be executed after the operations.
+Specify hooks to be executed after operations.
 
 - Requied false
 
