@@ -2,7 +2,7 @@
 # Scenario YAML Structure
 
 Rundock uses [Structured YAML](http://www.yaml.org/spec/1.2/spec.html#id2760395) File.
-That has the following sections.
+That has following sections.
 
 1. [Scenario Section](https://github.com/hiracy/rundock/wiki/Scenario-Section)
 2. [Target Information Section](https://github.com/hiracy/rundock/wiki/Target-Information-Section)
@@ -11,7 +11,7 @@ That has the following sections.
 
 ## Omit Sections
 
-You can be omitted sections below the Target Information.
+You can be omitted sections below Target Information.
 
 ### full sections
 
@@ -103,7 +103,7 @@ anyhost-01:
 
 # Hostgroup YAML Structure
 
-Hostgroup file is an alias of configuration up to the target information sections.
+Hostgroup file is an alias of configuration up to target information sections.
 
 It's used to complement the rundock-ssh.
 
