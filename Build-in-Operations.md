@@ -2,13 +2,13 @@
 
 Rundock operations basically consists of a plug-in module.
 
-However, the following you can use by default.
+However,You can use following operations by default.
 
 ## command
 
 Execute commands.
 
-If 'errexit: &#x3008;true or false&#x3009;' specified. switch the interruption when the execution error has occured.
+If 'errexit: &#x3008;true or false&#x3009;' specified. switch interruption when execution error has occured.
 
 ### [scheme(Kwalify)]
 
@@ -160,7 +160,7 @@ deploy_task:
 
 |Value  |Content|
 |:------|:------|
-|Hash   |Specify mapping for the template conversion|
+|Hash   |Specify mapping for template conversion|
 
 ### &#x3008;bind_name&#x3009;
 
