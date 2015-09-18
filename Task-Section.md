@@ -1,7 +1,7 @@
 
 # Task Information Section
 
-Task Information section, you can write entity of the task operations specified in the scenario section.
+Task Information section, you can write entity of task operations specified in scenario section.
 
 # structure
 
@@ -41,7 +41,7 @@ write_echo:
 
 #### &#x3008;task_name&#x3009;
 
-Specify the task entity of [scenario section](https://github.com/hiracy/rundock/wiki/Scenario-Section#operation_name).
+Specify task entity of [scenario section](https://github.com/hiracy/rundock/wiki/Scenario-Section#operation_name).
 
 - Requied false
 
