@@ -30,7 +30,7 @@ mapping:
 - target: anyhost-01
   command:
     - "rm -f /var/tmp/aaa"
-  hook: file_hook_one
+  hook: logging
 ---
 anyhost-01:
   host: 192.168.10.11
