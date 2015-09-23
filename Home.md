@@ -8,7 +8,8 @@ Welcome to rundock wiki!
   - [Target Information Section](https://github.com/hiracy/rundock/wiki/Target-Information-Section)
   - [Task Section](https://github.com/hiracy/rundock/wiki/Task-Section)
   - [Hook Section](https://github.com/hiracy/rundock/wiki/Hook-Section)
-- How to create plugins
+- How to use and create plugins
   - [Overview](https://github.com/hiracy/rundock/wiki/Plugin-Overview)
+  - [Usage](https://github.com/hiracy/rundock/wiki/Plugin-Usage)
   - [Operation Plugin](https://github.com/hiracy/rundock/wiki/Plugin-Operation)
   - [Hook Plugin](https://github.com/hiracy/rundock/wiki/Plugin-Hook)
