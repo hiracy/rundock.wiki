@@ -6,7 +6,7 @@
 bundle gem rundock-plugin-operation-myplugin
 ```
 
-- Create class that extended [Rundock::Operation::Base:(https://github.com/hiracy/rundock/blob/master/lib/rundock/operation/base.rb) to (gem_root)/lib/rundock/plugin/operation/myplugin.rb.
+- Create class that extended [Rundock::Operation::Base](https://github.com/hiracy/rundock/blob/master/lib/rundock/operation/base.rb) to (gem_root)/lib/rundock/plugin/operation/myplugin.rb.
 
 ```myplugin.rb
 require 'rundock/operation/base'
