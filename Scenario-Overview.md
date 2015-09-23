@@ -126,3 +126,64 @@ host-alias-01:
 ```
 rundock ssh -g /path/to/your-dir/hostgroup.yml -c 'your-gread-command'
 ```
+
+## External file
+
+You can externalize to file other than scenario section by using command option.
+
+### Usage
+
+- --targetgroup/-g
+
+	Externalize to target information section
+
+- --tasks/-t
+
+	Externalize to task information section
+
+- --hooks/-k
+
+	Externalize to hook information section
+
+#### [sample]
+
+```
+$ rundock do /path/to/your_scenario.yml -g /path/to/your_target.yml -t /path/to/your_task.yml -k /path/to/your_hook.yml
+```
+
+##### your_scenario.yml
+
+```
+- target: host-alias-01
+  task:
+    - anytask
+  hook:
+    - logging
+```
+
+##### your_target.yml
+
+```
+host-alias-01:
+  host: 192.168.1.12
+  ssh_opts:
+    port: 2222
+    user: anyuser
+    keys: ["~/.ssh/id_rsa_anyuser"]
+```
+
+##### your_task.yml
+
+```
+anytask:
+  - "uname -a"
+  - "sudo sed -i -e 's/HOSTNAME=old-host-01/HOSTNAME=new-host-01/g' /etc/sysconfig/network"
+```
+
+##### your_hook.yml
+
+```
+logging:
+  hook_type: file
+  filepath: /var/log/rundock.log
+```
