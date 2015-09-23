@@ -7,7 +7,7 @@ gem search "rundock-plugin-*"
 # Install
 
 ```
-gem install "rundock-plugin-your-wanted-plugin"
+gem install "rundock-plugin-(your-wanted-plugin)"
 ```
 
 # Upload your Rundock Plugin
