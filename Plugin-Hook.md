@@ -78,7 +78,7 @@ end
 
 #### contents
 
-"@contents" is hook attributes in scenario and hook file.
+"@contents" is hook attributes in scenario or hook file.
 
 - hook.yml
 
