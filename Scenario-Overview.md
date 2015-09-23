@@ -127,7 +127,7 @@ host-alias-01:
 rundock ssh -g /path/to/your-dir/hostgroup.yml -c 'your-gread-command'
 ```
 
-## External file
+## Externalize scenario sections
 
 You can externalize to file other than scenario section by using command option.
 
