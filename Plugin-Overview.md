@@ -4,8 +4,8 @@ Rundock is plugin-based framework.
 
 You can get a variety of operation by making two following plugin.
 
-1. Operation Plugin
-2. Hook Plugin
+1. [Operation Plugin](https://github.com/hiracy/rundock/wiki/Plugin-Operation)
+2. [Hook Plugin](https://github.com/hiracy/rundock/wiki/Plugin-Hook)
 
 ## Operation Plugin
 
