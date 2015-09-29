@@ -15,5 +15,5 @@ second_access_server:
   ssh_opts:
     port: 2222
     user: anyuser
-    proxy: Net::SSH::Proxy::Command.new("ssh -p22222 -i ~/.ssh/id_rsa first_access_server nc %h %p”)
+    proxy: "Net::SSH::Proxy::Command.new('ssh -p22222 -i ~/.ssh/id_rsa first_access_server nc %h %p')"
 ```
