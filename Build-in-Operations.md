@@ -6,9 +6,15 @@ However,You can use following operations by default.
 
 ## command
 
-Execute commands.
+Execute commands(String) and options(Hash).
 
-If 'errexit: &#x3008;true or false&#x3009;' specified. switch interruption when execution error has occured.
+- options
+
+|name    |value type|Content   |
+|:-------|:---------|:---------|
+|errexit |boolean   |Switch interruption when execution error has occured.|
+|cwd     |string    |Change directory location.|
+|sudo    |boolean   |Whether add sudo to head or not.|
 
 ### [scheme(Kwalify)]
 
