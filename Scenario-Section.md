@@ -35,6 +35,10 @@ sequence:
   command:
     - hostname
     - cp /tmp/aaa /var/tmp/aaa
+- target: 192.168.10.12
+  command:
+    - hostname
+    - cp /tmp/bbb /var/tmp/bbb
 - target_group: anyhostgroup
   command:
     - sed -i -e "s/abc/def/g" /var/tmp/aaa
@@ -46,10 +50,10 @@ anyhostgroup:
     - anyhost-02
 anyhost-01:
   target_type: host
-  host: 192.168.10.11
-anyhost-01:
+  host: 10.1.10.11
+anyhost-02:
   target_type: host
-  host: 192.168.10.11
+  host: 10.1.10.12
   ssh_opts:
     port: 2222
     user: anyuser
