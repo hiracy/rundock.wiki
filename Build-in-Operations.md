@@ -62,11 +62,15 @@ sequence:
 - target: 192.168.10.11
   task:
     - any_task
+    - any_task_with_args arg1 arg2
 ---
 ---
 any_task:
   command:
     - sed -i -e "s/abc/def/g" /var/tmp/aaa
+any_task_with_args:
+  command:
+    - echo $1 > /var/tmp/$2
 ```
 
 ## deploy
