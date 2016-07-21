@@ -25,6 +25,7 @@ mapping:
 - target: anyhost-01
   task:
     - write_echo
+    - write_echo_with_args arg1 arg2
 ---
 anyhost-01:
   target_type: host
@@ -34,7 +35,11 @@ write_echo:
   command:
     - echo 'Hello Rundock.' > /tmp/aaa
     - chmod 755 /tmp/aaa
-    - sed -i -e "s/abc/def/g" /tmp/aaa > /etc/rundock/bbb 
+    - sed -i -e "s/abc/def/g" /tmp/aaa > /etc/rundock/bbb
+write_echo_with_args:
+  command:
+    - echo 'Hello Rundock. $1' > /tmp/$2
+    - chmod 755 /tmp/$2
 ```
 
 ### detail
@@ -42,6 +47,7 @@ write_echo:
 #### &#x3008;task_name&#x3009;
 
 Specify task entity of [scenario section](https://github.com/hiracy/rundock/wiki/Scenario-Section#operation_name).
+You can use shell-script like arguments($# $@ $1~) that defined scenario section.
 
 - Requied false
 
