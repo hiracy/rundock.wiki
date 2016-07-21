@@ -46,7 +46,7 @@ write_echo_with_args:
 
 #### &#x3008;task_name&#x3009;
 
-Specify task entity of [scenario section](https://github.com/hiracy/rundock/wiki/Scenario-Section#operation_name).  
+Specify task entity of [scenario section](https://github.com/hiracy/rundock/wiki/Scenario-Section#operation_name).
 
 - Requied false
 
@@ -56,4 +56,5 @@ Specify task entity of [scenario section](https://github.com/hiracy/rundock/wiki
 
 #### &#x3008;operation_name&#x3009;
 
-This content is same as [scenario section](https://github.com/hiracy/rundock/wiki/Scenario-Section#operation_name).
+This content is same as [scenario section](https://github.com/hiracy/rundock/wiki/Scenario-Section#operation_name).  
+You can use shell-script like arguments($# $@ $1~) that defined scenario section.
