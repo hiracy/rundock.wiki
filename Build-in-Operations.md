@@ -63,6 +63,7 @@ sequence:
   task:
     - any_task
     - any_task_with_args arg1 arg2
+    - any_task_with_running_platform_environment
 ---
 ---
 any_task:
@@ -71,6 +72,9 @@ any_task:
 any_task_with_args:
   command:
     - echo $1 > /var/tmp/$2
+any_task_with_running_platform_environment:
+  command:
+    - echo "My language is ${LANG}" > /home/${USER}
 ```
 
 ## deploy
