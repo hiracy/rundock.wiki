@@ -15,5 +15,5 @@ Welcome to rundock wiki!
   - [Hook Plugin](https://github.com/hiracy/rundock/wiki/Plugin-Hook)
 - Tips
   - [Use SSH gateway](https://github.com/hiracy/rundock/wiki/Use-SSH-gateway)
-  - :new:[Execute with task arguments](https://github.com/hiracy/rundock/wiki/Execute-with-task-arguments)
+  - :new:[Execute with task arguments](https://github.com/hiracy/rundock/wiki/Execute-task-with-arguments)
   - :new:[Execute with platform environments](https://github.com/hiracy/rundock/wiki/Execute-task-with-platform-environments)
