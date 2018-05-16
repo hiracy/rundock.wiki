@@ -3,11 +3,11 @@ You can use SSH gateway by ["Net::SSH::Proxy::Command"](https://github.com/capis
 - your_scenario.yml
 
 ```
-- target: second_access_server
+- target: your_access_server
   command:
     - hostname
 ---
-second_access_server:
+your_access_server:
   target_type: host
   host: 192.168.10.12
   ssh_opts:
