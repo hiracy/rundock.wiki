@@ -13,4 +13,5 @@ Welcome to rundock wiki!
   - [Usage](https://github.com/hiracy/rundock/wiki/Plugin-Usage)
   - [Operation Plugin](https://github.com/hiracy/rundock/wiki/Plugin-Operation)
   - [Hook Plugin](https://github.com/hiracy/rundock/wiki/Plugin-Hook)
-- [Tips](https://github.com/hiracy/rundock/wiki/Tips)
+- Tips
+  - [Use SSH gateway](https://github.com/hiracy/rundock/wiki/Use-SSH-gateway)
