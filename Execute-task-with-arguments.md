@@ -6,6 +6,7 @@ You can execute task with any string arguments
 - target: deploy_to_servers
   task:
      - execute_with_arguments aaa bbb
+     - execute_with_arguments_all aaa bbb ccc
 ---
 deploy_to_servers:
   target_type: group
@@ -16,4 +17,7 @@ deploy_to_servers:
 execute_with_arguments:
   command:
     - echo $1 $2    # "aaa bbb"
+execute_with_arguments_all:
+  command:
+    - echo $@       # "aaa bbb ccc"
 ```
