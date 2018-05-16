@@ -16,13 +16,13 @@ Edit your targetgroup to "targetgroup.yml" like this sample.
 
 ```
 # target section
-- target: 192.168.1.11
-- target: host-alias-01
+- target: 192.168.1.11       # ssh access ip address
+- target: host-alias-01      # target alias name
 ---
 # target information section
-host-alias-01:
-  host: 192.168.1.12
-  ssh_opts:
+host-alias-01:               # target alias detail
+  host: 192.168.1.12         # ssh access ip address
+  ssh_opts:                  # ssh access information
     port: 2222
     user: anyuser
     keys: ["~/.ssh/id_rsa_anyuser"]
@@ -38,8 +38,8 @@ Edit your operation scenario to "[scenario.yml](https://github.com/hiracy/rundoc
 
 ```
 # scenario section
-- target: 192.168.1.11
-  command:
+- target: 192.168.1.11                                                                          # ssh access ip address
+  command:                                                                                      # command line to execute in order
     - "sudo hostname new-host-01"
     - "sudo sed -i -e 's/HOSTNAME=old-host-01/HOSTNAME=new-host-01/g' /etc/sysconfig/network"
 - target: host-alias-01
