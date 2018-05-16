@@ -17,3 +17,4 @@ Welcome to rundock wiki!
   - [Use SSH gateway](https://github.com/hiracy/rundock/wiki/Use-SSH-gateway)
   - :new:[Execute with task arguments](https://github.com/hiracy/rundock/wiki/Execute-task-with-arguments)
   - :new:[Execute with platform environments](https://github.com/hiracy/rundock/wiki/Execute-task-with-platform-environments)
+  - :new:[Execute with external task libraries](https://github.com/hiracy/rundock/wiki/Execute-with-task-libraries)
