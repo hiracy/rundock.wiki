@@ -12,27 +12,13 @@ $ gem install rundock
 
 ## Usage
 
-### Live command execution with host configuration
+### Configure your default ssh options
 
-Edit your targetgroup to "targetgroup.yml" like this sample.
+Firstly, you need to make config to log in with ssh
 
 ```
-# target section
-- target: 192.168.1.11       # ssh access ip address
-- target: host-alias-01      # target alias name
----
-# target information section
-host-alias-01:               # target alias detail
-  host: 192.168.1.12         # ssh access ip address
-  ssh_opts:                  # ssh access information
-    port: 2222
-    user: anyuser
-    keys: ["~/.ssh/id_rsa_anyuser"]
+$ rundock configure
 ```
-
-and execute rundock.
-
-    $ rundock ssh -g /path/to/your-dir/targetgroup.yml -c 'your-gread-command'
 
 ### Command execution with all in one scenario configuration
 
@@ -72,6 +58,28 @@ install_bundler:
 and execute rundock.
 
     $ rundock do /path/to/your-dir/scenario.yml
+
+### Live command execution with host configuration
+
+Edit your targetgroup to "targetgroup.yml" like this sample.
+
+```
+# target section
+- target: 192.168.1.11       # ssh access ip address
+- target: host-alias-01      # target alias name
+---
+# target information section
+host-alias-01:               # target alias detail
+  host: 192.168.1.12         # ssh access ip address
+  ssh_opts:                  # ssh access information
+    port: 2222
+    user: anyuser
+    keys: ["~/.ssh/id_rsa_anyuser"]
+```
+
+and execute rundock.
+
+    $ rundock ssh -g /path/to/your-dir/targetgroup.yml -c 'your-gread-command'
 
 ### Command execution with default ssh options
 
