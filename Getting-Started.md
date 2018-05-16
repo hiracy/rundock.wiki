@@ -12,6 +12,8 @@ $ gem install rundock
 
 ## Usage
 
+### Command execution with any hosts
+
 Edit your targetgroup to "targetgroup.yml" like this sample.
 
 ```
