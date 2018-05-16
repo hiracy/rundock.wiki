@@ -6,8 +6,6 @@ You can run scenarios with external library task files.
 - target: deploy_to_servers
   task:
      - install_nginx
-     - setting_nginx
-     - start_nginx
 ---
 deploy_to_servers:
   target_type: group
