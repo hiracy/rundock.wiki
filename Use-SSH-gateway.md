@@ -1,5 +1,3 @@
-# Use SSH gateway
-
 You can use SSH gateway by ["Net::SSH::Proxy::Command"](https://github.com/capistrano/capistrano/issues/725), not only using ssh_config.
 
 ### [sample]
