@@ -12,7 +12,7 @@ $ gem install rundock
 
 ## Usage
 
-### Command execution with any hosts
+### Live command execution with host configuration
 
 Edit your targetgroup to "targetgroup.yml" like this sample.
 
@@ -34,7 +34,7 @@ and execute rundock.
 
     $ rundock ssh -g /path/to/your-dir/targetgroup.yml -c 'your-gread-command'
 
-or
+### Command execution with all in one scenario configuration
 
 Edit your operation scenario to "[scenario.yml](https://github.com/hiracy/rundock/blob/master/scenario_sample.yml)" like this sample.
 
@@ -73,9 +73,11 @@ and execute rundock.
 
     $ rundock do /path/to/your-dir/scenario.yml
 
+### Command execution with default ssh options
+
 You can also specify [default_ssh_options.yml](https://github.com/hiracy/rundock/blob/master/default_ssh.yml) [(Net::SSH options)](http://net-ssh.github.io/net-ssh/classes/Net/SSH.html) file contents that you specified "-d" option to the default ssh options.
 
-- use adhoc ssh
+- use ad hoc ssh configuration
 
 ```
 $ rundock ssh -g /path/to/your-dir/targetgroup.yml -c 'your-gread-command' -d /path/to/your-dir/default_ssh_options.yml
