@@ -18,7 +18,7 @@ sequence:
     'target_group':
       type:     str
       required: false
-    <operation_name>:
+    <other_target_name>:
       type:     map
       required: false
     'hook':
