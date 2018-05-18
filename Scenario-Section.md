@@ -12,27 +12,12 @@ type: seq
 sequence:
   - type: map
     mapping:
-    'target':
+    <target_name>:
       type:     str
+      required: true
+    <operation_name>:
+      type:     map
       required: false
-      mapping:
-      <operation_name>:
-        type:     map
-        required: true
-    'target_group':
-      type:     str
-      required: false
-      mapping:
-      <operation_name>:
-        type:     map
-        required: true
-    <other_target_name>:
-      type:     str
-      required: false
-      mapping:
-      <operation_name>:
-        type:     map
-        required: true
     'hook':
       type:
         - str
@@ -73,21 +58,23 @@ anyhost-02:
 
 # detail
 
-## target
+## <target_name>
+
+### target
 
 Specify target in order from top of unit of processing.
 
-- Requied false
+- Requied true
 
 |Value    |Content|
 |:--------|:------|
 |String   |Specify [target](https://github.com/hiracy/rundock/wiki/Target-Information-Section) or **resolvable hostname or real ip address**|
 
-## target_group
+### target_group
 
 Specify targets that defined target information section in order from top of unit of processing.
 
-- Requied false
+- Requied true
 
 |Value    |Content|
 |:--------|:------|
