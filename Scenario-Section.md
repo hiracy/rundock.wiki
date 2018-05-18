@@ -58,9 +58,7 @@ anyhost-02:
 
 # detail
 
-## <target_name>
-
-### target
+## target
 
 Specify target in order from top of unit of processing.
 
