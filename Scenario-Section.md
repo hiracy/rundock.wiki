@@ -15,12 +15,24 @@ sequence:
     'target':
       type:     str
       required: false
+      mapping:
+      <operation_name>:
+        type:     map
+        required: true
     'target_group':
       type:     str
       required: false
+      mapping:
+      <operation_name>:
+        type:     map
+        required: true
     <other_target_name>:
-      type:     map
+      type:     str
       required: false
+      mapping:
+      <operation_name>:
+        type:     map
+        required: true
     'hook':
       type:
         - str
