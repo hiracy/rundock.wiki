@@ -12,7 +12,7 @@ type: seq
 sequence:
   - type: map
     mapping:
-    <target_name>:
+    target:
       type:     str
       required: true
     <operation_name>:
@@ -36,7 +36,7 @@ sequence:
   command:
     - hostname
     - cp /tmp/bbb /var/tmp/bbb
-- target_group: anyhostgroup
+- target: anyhostgroup
   command:
     - sed -i -e "s/abc/def/g" /var/tmp/aaa
 ---
@@ -69,16 +69,6 @@ Specify target in order from top of unit of processing.
 |Value    |Content|
 |:--------|:------|
 |String   |Specify [target](https://github.com/hiracy/rundock/wiki/Target-Information-Section) or **resolvable hostname or real ip address**|
-
-### target_group
-
-Specify targets that defined target information section in order from top of unit of processing.
-
-- Requied true
-
-|Value    |Content|
-|:--------|:------|
-|String   |Specify [target group](https://github.com/hiracy/rundock/wiki/Target-Information-Section)|
 
 ## &#x3008;operation_name&#x3009;
 
