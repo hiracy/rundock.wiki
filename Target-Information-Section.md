@@ -34,7 +34,7 @@ mapping:
 - target: anyhost-01
   command:
     - sed -i -e "s/abc/def/g" /var/tmp/aaa
-- target_group: anyhostgroup
+- target: anyhostgroup
   command:
     - sed -i -e "s/abc/def/g" /var/tmp/aaa
 ---
