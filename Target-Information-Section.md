@@ -48,13 +48,11 @@ anyohost-01:
   ssh_opts:
     port: 22
     user: anyuser
-  machine_type: ec2
 anyohost-02:
   host: 192.168.1.12
   ssh_opts:
     port: 2222
     user: anotheruser
-  machine_type: ec2
 ```
 
 # detail
